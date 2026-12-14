@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Luis Felipe Marrote
 
-<!--
-**LuisFelipeMarrote/LuisFelipeMarrote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineer exploring backend development, algorithms,
+and embedded systems.
 
-Here are some ideas to get you started:
+Currently studying Java and Spring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+- [MIPS Processor](https://github.com/LuisFelipeMarrote/MIPSprocessor)
+  — A VHDL processor project with simulation in Quartus and ModelSim.
+
+- [8-Puzzle Solver](https://github.com/LuisFelipeMarrote/8puzzleSolver)
+  — A Python solver using A* to find a shortest solution.
+
+- [Recipe Application](https://github.com/LuisFelipeMarrote/site_receitas)
+  — An academic web application for storing and searching recipes.
+
+### Technologies
+
+Java · Python · C/C++ · JavaScript · VHDL · MySQL
+
+[Connect on LinkedIn](https://br.linkedin.com/in/luis-felipe-marrote-ferreira)
